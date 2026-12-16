@@ -105,6 +105,12 @@
 			<artifactId>spring-ai-starter-model-google-genai-embedding</artifactId>
 		</dependency>
 
+		<!-- <dependency>
+		<groupId>io.pinecone</groupId>
+			<artifactId>pinecone-client</artifactId>
+			<version>5.1.0</version>
+		</dependency> -->
+
 
 
 

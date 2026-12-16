@@ -1,3 +1,4 @@
+﻿import React from "react";
 import { useState } from "react";
 import {
   NavLink,
@@ -505,7 +506,7 @@ function StudentLayout() {
             =================================================== */}
         <footer className="student-footer">
           <span>
-            © {new Date().getFullYear()} AI Smart College Assistant
+            Â© {new Date().getFullYear()} AI Smart College Assistant
           </span>
 
           <span className="student-footer-divider"></span>

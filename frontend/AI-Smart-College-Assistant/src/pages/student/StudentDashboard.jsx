@@ -1,3 +1,4 @@
+﻿import React from "react";
 import { useNavigate } from "react-router-dom";
 
 const stats = [
@@ -371,7 +372,7 @@ function StudentDashboard() {
                   </div>
 
                   <span>
-                    {item.faculty} • {item.room}
+                    {item.faculty} â€¢ {item.room}
                   </span>
                 </div>
 

@@ -1,3 +1,4 @@
+﻿import React from "react";
 import { Link, Outlet } from "react-router-dom";
 
 function AuthLayout() {
@@ -137,7 +138,7 @@ function AuthLayout() {
             Your information is protected
           </span>
 
-          <span>© {new Date().getFullYear()} AI Smart College Assistant</span>
+          <span>Â© {new Date().getFullYear()} AI Smart College Assistant</span>
         </div>
       </main>
     </div>

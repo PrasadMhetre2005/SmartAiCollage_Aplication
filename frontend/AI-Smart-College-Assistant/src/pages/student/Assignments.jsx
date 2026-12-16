@@ -1,3 +1,4 @@
+﻿import React from "react";
 import { useMemo, useState } from "react";
 import { useNavigate } from "react-router-dom";
 
@@ -953,7 +954,7 @@ function Assignments() {
                       marginBottom: 7,
                     }}
                   >
-                    {selectedAssignment.code} •{" "}
+                    {selectedAssignment.code} â€¢{" "}
                     {selectedAssignment.subject}
                   </div>
 
